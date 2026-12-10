@@ -1,0 +1,11 @@
+# 备份文件
+backup/
+
+# 临时脚本
+_*.py
+_*.json
+
+# 系统
+.DS_Store
+Thumbs.db
+desktop.ini
